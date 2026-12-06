@@ -16,8 +16,9 @@ CC Debugger or a SmartRF04/05 evaluation board.
   udev rule it needs.
 - Looks at home on the Ubuntu desktop: it follows the light or dark theme and the accent colour
   of the system, and speaks English, German, Spanish, French, Portuguese, Russian and Chinese.
-- One self-contained binary written in Rust with GPUI; the programming engine, a Rust port of
-  [cc-tool](https://sourceforge.net/projects/cctool/), is built in.
+- One self-contained binary written in [Rust](https://www.rust-lang.org/) with
+  [GPUI](https://www.gpui.rs/), the UI framework of the Zed editor; the programming engine, a
+  Rust port of [cc-tool](https://sourceforge.net/projects/cctool/), is built in.
 
 ## Crates
 
@@ -58,11 +59,12 @@ cargo build --release
 ./target/release/cc-flash-prog
 ```
 
-The code needs Rust 1.100 or newer (edition 2024); `rust-toolchain.toml` selects the latest
-stable toolchain.
+The code needs [Rust](https://www.rust-lang.org/tools/install) 1.100 or newer (edition 2024);
+`rust-toolchain.toml` selects the latest stable toolchain.
 
-GPUI needs Wayland (GNOME, KDE, wlroots). libusb is built in, through the `vendored` feature
-of rusb.
+[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui) is taken from the Zed
+repository at a fixed commit (see `Cargo.toml`). It needs Wayland (GNOME, KDE, wlroots). libusb
+is built in, through the `vendored` feature of rusb.
 
 ### AppImage
 
