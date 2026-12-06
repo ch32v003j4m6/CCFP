@@ -3,6 +3,10 @@
 A desktop tool for Linux that programs Texas Instruments CC-series wireless chips through a
 CC Debugger or a SmartRF04/05 evaluation board.
 
+<p align="center">
+  <img src="img/app.png" alt="The CC Flash Programmer window" width="635">
+</p>
+
 - Erases, programs, verifies and reads the flash of CC111x, CC243x, CC251x and CC253x/CC254x
   chips from Intel HEX files, and can append to the flash and patch bytes on the fly.
 - Reads and writes the IEEE (MAC) address of ZigBee chips, and can keep the chip's own address
