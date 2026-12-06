@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The SmartRF04EB clone (`11A0:EB20`) reports a CC2530 even with no chip connected. The device
+  list now asks the chip itself (debug mode and status, then lets it run) and shows "N/A" when no
+  chip answers; a clone without a chip is looked at again every 3 seconds, so a chip connected
+  later appears without plugging the programmer in again.
+
 ## 0.1.0
 
 - GUI on GPUI: the main window with the System-on-Chip, MSP430 and evaluation board tabs, and

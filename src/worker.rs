@@ -9,6 +9,7 @@ use std::time::{Duration, Instant};
 
 use crate::i18n::{t, tf};
 use cc_tool::hex::{hex_file_load, hex_file_save};
+use cc_tool::programmer::Protocol;
 use cc_tool::usb::list_bus_devices;
 use cc_tool::{
     CcProgrammer, DataSection, DataSectionStore, InterfaceSpeed, OpenResult, SUPPORTED_DEVICES,
@@ -31,6 +32,9 @@ pub struct Device {
     pub fw_rev: u16,
     /// The chip is known to cc-tool.
     pub supported: bool,
+    /// A SmartRF04EB clone without a chip: looked at again from time to
+    /// time, as it does not tell when a chip is connected.
+    pub recheck: bool,
 }
 
 impl Device {
@@ -163,9 +167,14 @@ pub fn start() -> Worker {
     Worker { jobs, reports }
 }
 
+/// How often a SmartRF04EB clone without a chip is looked at again.
+const RECHECK: Duration = Duration::from_secs(3);
+
 fn run(jobs: Receiver<Job>, tx: Sender<Report>) {
     let mut known: Option<Vec<(u8, u8)>> = None;
     let mut last_scan = Instant::now() - Duration::from_secs(10);
+    let mut devices: Vec<Device> = Vec::new();
+    let mut last_recheck = Instant::now();
     loop {
         match jobs.try_recv() {
             Ok(Job::Rescan) => {
@@ -196,8 +205,8 @@ fn run(jobs: Receiver<Job>, tx: Sender<Report>) {
                 .map(|d| (d.bus, d.address))
                 .collect();
             if known.as_ref() != Some(&present) {
-                let devices: Vec<Device> =
-                    present.iter().filter_map(|&(b, a)| query(b, a)).collect();
+                devices = present.iter().filter_map(|&(b, a)| query(b, a)).collect();
+                last_recheck = Instant::now();
                 let denied = if devices.len() < present.len() {
                     crate::udev::denied()
                         .into_iter()
@@ -207,12 +216,28 @@ fn run(jobs: Receiver<Job>, tx: Sender<Report>) {
                     Vec::new()
                 };
                 known = Some(present);
-                if tx.send(Report::Devices(devices)).is_err() {
+                if tx.send(Report::Devices(devices.clone())).is_err() {
                     return;
                 }
                 if !denied.is_empty() && tx.send(Report::NoAccess(denied)).is_err() {
                     return;
                 }
+            }
+        }
+        if known.is_some() && last_recheck.elapsed() >= RECHECK && devices.iter().any(|d| d.recheck)
+        {
+            last_recheck = Instant::now();
+            let mut changed = false;
+            for d in devices.iter_mut().filter(|d| d.recheck) {
+                if let Some(new) = query(d.bus, d.address)
+                    && new != *d
+                {
+                    *d = new;
+                    changed = true;
+                }
+            }
+            if changed && tx.send(Report::Devices(devices.clone())).is_err() {
+                return;
             }
         }
         std::thread::sleep(Duration::from_millis(50));
@@ -226,8 +251,21 @@ fn query(bus: u8, address: u8) -> Option<Device> {
         return None;
     }
     let info = p.programmer_info()?.clone();
-    let (name, supported) = p.unit_status();
-    let chip_id = p.unit_id();
+    let (mut name, mut supported) = p.unit_status();
+    let mut chip_id = p.unit_id();
+    // The SmartRF04EB clone reports a CC2530 whether a chip is connected or
+    // not: ask the chip itself (debug mode and its status, then let it run).
+    let clone = info.usb_device.protocol == Protocol::Chipcon;
+    if clone && chip_id != 0 {
+        let answers = matches!(p.unit_connect(), Ok(true));
+        let _ = p.unit_close();
+        if answers {
+            (name, supported) = p.unit_status();
+            chip_id = p.unit_id();
+        } else {
+            (name, supported, chip_id) = (String::new(), false, 0);
+        }
+    }
     p.close();
     Some(Device {
         bus,
@@ -239,6 +277,7 @@ fn query(bus: u8, address: u8) -> Option<Device> {
         fw_id: info.fw_version,
         fw_rev: info.fw_revision,
         supported,
+        recheck: clone && chip_id == 0,
     })
 }
 
