@@ -54,6 +54,9 @@ cargo build --release
 ./target/release/cc-flash-prog
 ```
 
+The code needs Rust 1.100 or newer (edition 2024); `rust-toolchain.toml` selects the latest
+stable toolchain.
+
 GPUI needs Wayland (GNOME, KDE, wlroots). libusb is built in, through the `vendored` feature
 of rusb.
 
