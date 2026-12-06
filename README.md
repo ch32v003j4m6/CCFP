@@ -114,7 +114,10 @@ Page is not supported either.
 ## License
 
 GPL-2.0-only, the license of cc-tool. The programming engine in `crates/cc-tool` is a port of
-cc-tool, Copyright (C) 2011 George Stark.
+cc-tool 0.26, Copyright (C) 2011 George Stark:
+
+- original project: <https://sourceforge.net/projects/cctool/>
+- source mirror on GitHub (the source of the Debian package): <https://github.com/dashesy/cc-tool>
 
 SmartRF and CC Debugger are trademarks of Texas Instruments. They name the hardware the program
 works with; the program is not made or endorsed by Texas Instruments.
