@@ -1113,10 +1113,19 @@ impl Prog {
         body = body.children(self.tab_control(cx));
         body = body.child(self.programmer_bar());
         body = body.children(self.tab_page(window, cx));
+        // As wide as the longest mode in the language, so the field ends
+        // with its text; "Update EB Firmware" follows it.
+        let modes = items(&MODES);
+        let mode_x = dx(129.);
+        let mode_w = modes
+            .iter()
+            .map(|m| text_width(window, m))
+            .fold(0., f32::max)
+            + 46.;
         body = body.child(self.combo(
             "mode",
-            (dx(129.), dy(22.) + 1., dx(180.)),
-            items(&MODES),
+            (mode_x, dy(22.) + 1., mode_w),
+            modes,
             Some(self.mode),
             !self.busy,
             window,
@@ -1126,7 +1135,7 @@ impl Prog {
         if self.mode == 1 {
             body = body.child(self.push_button(
                 "update-fw",
-                (dx(326.), dy(22.) + 1., 170., theme::ROW_H),
+                (mode_x + mode_w + 16., dy(22.) + 1., 170., theme::ROW_H),
                 "Update EB Firmware",
                 false,
                 cx,

@@ -4,6 +4,8 @@
 
 - The "Write protect" list is as wide as its longest item, so "Code 7 - No chip selected" and its
   translations are no longer cut off.
+- The "What do you want to program?" field is as wide as its longest item in the language, and
+  "Update EB Firmware" follows it.
 
 ## 0.1.1
 
