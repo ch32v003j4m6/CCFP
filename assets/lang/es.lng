@@ -531,3 +531,22 @@ ES:>Quítela en un terminal con estos comandos:\n\n{}
 
 EN:>Main menu
 ES:>Menú principal
+
+# Status bar.
+EN:>Programmer: not connected
+ES:>Programador no conectado
+
+EN:>Programmer: {}
+ES:>Programador: {}
+
+EN:>Programmers: {}
+ES:>Programadores: {}
+
+EN:>Programmer found, no USB access: {}
+ES:>Programador encontrado, sin acceso USB: {}
+
+EN:>Chip: {}
+ES:>Chip: {}
+
+EN:>Chip: not detected
+ES:>Chip no detectado

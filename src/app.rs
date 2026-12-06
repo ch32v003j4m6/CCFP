@@ -198,6 +198,8 @@ pub struct Prog {
     pub ieee_menu: Option<gpui::Point<gpui::Pixels>>,
     /// The udev rule was offered in this session.
     udev_asked: bool,
+    /// The connected programmers that cannot be opened (no USB access).
+    pub no_access_list: Vec<String>,
     /// The language menu of the title bar is open.
     pub lang_menu: bool,
     /// The main menu of the title bar (the USB access rule) is open.
@@ -338,6 +340,7 @@ impl Prog {
             auto_increment: false,
             status: String::new(),
             status_kind: StatusKind::Normal,
+            no_access_list: Vec::new(),
             progress: 0.,
             busy: false,
             open: None,
@@ -605,6 +608,8 @@ impl Prog {
             match r {
                 Report::Devices(list) => {
                     self.devices = list;
+                    // A NoAccess report follows when some are denied.
+                    self.no_access_list.clear();
                     self.select_first();
                     self.sync_enabled(cx);
                 }
@@ -992,6 +997,7 @@ impl Prog {
     /// Connected programmers that cannot be opened: offers the rule once,
     /// later only says so in the status field.
     fn no_access(&mut self, devices: Vec<String>, window: &mut Window, cx: &mut Context<Self>) {
+        self.no_access_list = devices.clone();
         if self.busy {
             return;
         }

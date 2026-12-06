@@ -531,3 +531,22 @@ DE:>Entfernen Sie sie im Terminal mit diesen Befehlen:\n\n{}
 
 EN:>Main menu
 DE:>Hauptmenü
+
+# Status bar.
+EN:>Programmer: not connected
+DE:>Kein Programmer angeschlossen
+
+EN:>Programmer: {}
+DE:>Programmer: {}
+
+EN:>Programmers: {}
+DE:>Programmer: {}
+
+EN:>Programmer found, no USB access: {}
+DE:>Programmer gefunden, aber kein USB-Zugriff: {}
+
+EN:>Chip: {}
+DE:>Chip: {}
+
+EN:>Chip: not detected
+DE:>Kein Chip erkannt

@@ -531,3 +531,22 @@ PT:>Remova-a em um terminal com estes comandos:\n\n{}
 
 EN:>Main menu
 PT:>Menu principal
+
+# Status bar.
+EN:>Programmer: not connected
+PT:>Programador não conectado
+
+EN:>Programmer: {}
+PT:>Programador: {}
+
+EN:>Programmers: {}
+PT:>Programadores: {}
+
+EN:>Programmer found, no USB access: {}
+PT:>Programador encontrado, sem acesso USB: {}
+
+EN:>Chip: {}
+PT:>Chip: {}
+
+EN:>Chip: not detected
+PT:>Nenhum chip detectado

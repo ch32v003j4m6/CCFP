@@ -185,6 +185,14 @@ pub fn check_border() -> Hsla {
 pub fn error_bg() -> Hsla {
     c(0xc7162b, 0xc01c28)
 }
+/// The "connected" dot of the status bar (GNOME green).
+pub fn success() -> Hsla {
+    c(0x26a269, 0x2ec27e)
+}
+/// The "no access" dot of the status bar (GNOME yellow).
+pub fn warning() -> Hsla {
+    c(0xe5a50a, 0xf6d32d)
+}
 /// The popovers of combos and menus.
 pub fn popover() -> Hsla {
     c(0xffffff, 0x383838)

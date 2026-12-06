@@ -531,3 +531,22 @@ ZH:>请在终端中用以下命令删除：\n\n{}
 
 EN:>Main menu
 ZH:>主菜单
+
+# Status bar.
+EN:>Programmer: not connected
+ZH:>未连接编程器
+
+EN:>Programmer: {}
+ZH:>编程器：{}
+
+EN:>Programmers: {}
+ZH:>编程器：{}
+
+EN:>Programmer found, no USB access: {}
+ZH:>已找到编程器，但无 USB 访问权限：{}
+
+EN:>Chip: {}
+ZH:>芯片：{}
+
+EN:>Chip: not detected
+ZH:>未检测到芯片

@@ -531,3 +531,22 @@ FR:>Supprimez-la dans un terminal avec ces commandes :\n\n{}
 
 EN:>Main menu
 FR:>Menu principal
+
+# Status bar.
+EN:>Programmer: not connected
+FR:>Programmateur non connecté
+
+EN:>Programmer: {}
+FR:>Programmateur : {}
+
+EN:>Programmers: {}
+FR:>Programmateurs : {}
+
+EN:>Programmer found, no USB access: {}
+FR:>Programmateur trouvé, sans accès USB : {}
+
+EN:>Chip: {}
+FR:>Puce : {}
+
+EN:>Chip: not detected
+FR:>Aucune puce détectée

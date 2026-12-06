@@ -531,3 +531,22 @@ RU:>Удалите его в терминале этими командами:\n
 
 EN:>Main menu
 RU:>Главное меню
+
+# Status bar.
+EN:>Programmer: not connected
+RU:>Программатор не подключён
+
+EN:>Programmer: {}
+RU:>Программатор: {}
+
+EN:>Programmers: {}
+RU:>Программаторы: {}
+
+EN:>Programmer found, no USB access: {}
+RU:>Программатор найден, но нет доступа к USB: {}
+
+EN:>Chip: {}
+RU:>Чип: {}
+
+EN:>Chip: not detected
+RU:>Чип не обнаружен

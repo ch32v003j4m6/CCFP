@@ -12,8 +12,9 @@ use crate::app::{
     ACTIONS, BOOT_DEVICES, Dialog, EB_TABS, Field, IEEE_CHIP_TYPES, IeeeKind, MODES, Prog,
     SOC_TABS, SPEEDS, StatusKind, Tab, ieee_kind, page_lock_chip, write_protect_items,
 };
-use crate::i18n::{self, Lang, t};
+use crate::i18n::{self, Lang, t, tf};
 use crate::widgets::{self, Column, at};
+use crate::worker::Device;
 use crate::{chrome, theme};
 
 /// The window title.
@@ -31,7 +32,9 @@ const FRAME_R: f32 = R + 12.;
 
 /// The size of the dialog's client area.
 pub const WIDTH: f32 = FRAME_R + 16. - OX;
-pub const HEIGHT: f32 = 588. + BOTTOM_SHIFT;
+pub const HEIGHT: f32 = 588. + BOTTOM_SHIFT + BAR_H;
+/// The status bar under the tab page: the programmer and its chip.
+const BAR_H: f32 = 30.;
 
 /// The rows of the "Actions" group (room for the Ubuntu radio buttons).
 const ACTION_STEP: f32 = 23.;
@@ -844,6 +847,54 @@ impl Prog {
         ]
     }
 
+    /// The status bar: whether a programmer is connected, its name and ID,
+    /// and whether it sees a chip.
+    fn programmer_bar(&self) -> AnyElement {
+        let name = |d: &Device| format!("{} · ID {}", d.eb_type, d.eb_id);
+        let (color, text) = match self.devices.as_slice() {
+            [] if !self.no_access_list.is_empty() => (
+                theme::warning(),
+                tf(
+                    "Programmer found, no USB access: {}",
+                    &[&self.no_access_list.join(", ")],
+                ),
+            ),
+            [] => (
+                theme::grey_text(),
+                t("Programmer: not connected").to_string(),
+            ),
+            [d] => (theme::success(), tf("Programmer: {}", &[&name(d)])),
+            list => (
+                theme::success(),
+                tf(
+                    "Programmers: {}",
+                    &[&list.iter().map(name).collect::<Vec<_>>().join(", ")],
+                ),
+            ),
+        };
+        let chip = self.selected_device().or(self.devices.first()).map(|d| {
+            if d.has_chip() {
+                tf("Chip: {}", &[&d.chip])
+            } else {
+                t("Chip: not detected").to_string()
+            }
+        });
+        let y = HEIGHT - BAR_H - 6.;
+        at(dx(123.) + 4., y, FRAME_R - dx(123.) - 8., BAR_H)
+            .flex()
+            .flex_row()
+            .items_center()
+            .gap(px(8.))
+            .overflow_hidden()
+            .whitespace_nowrap()
+            .child(div().flex_none().size(px(8.)).rounded_full().bg(color))
+            .child(div().flex_1().overflow_hidden().text_ellipsis().child(text))
+            .when_some(chip, |d, chip| {
+                d.child(div().flex_none().text_color(theme::dim_text()).child(chip))
+            })
+            .into_any_element()
+    }
+
     fn separator(y: f32) -> AnyElement {
         span(130., dy(y), 1.)
             .child(widgets::separator())
@@ -988,11 +1039,16 @@ impl Prog {
             }
         });
         vec![
-            at(dx(123.), 88., FRAME_R - dx(123.), HEIGHT - 88. - 14.)
-                .rounded(px(10.))
-                .border_1()
-                .border_color(theme::light_border())
-                .into_any_element(),
+            at(
+                dx(123.),
+                88.,
+                FRAME_R - dx(123.),
+                HEIGHT - BAR_H - 88. - 14.,
+            )
+            .rounded(px(10.))
+            .border_1()
+            .border_color(theme::light_border())
+            .into_any_element(),
             at(dx(123.) + 8., 62., 500., 26.)
                 .child(headers)
                 .into_any_element(),
@@ -1046,6 +1102,7 @@ impl Prog {
             body = body.child(at(R - 142., 9., 24., 24.).child(self.menu_button(cx)));
         }
         body = body.children(self.tab_control(cx));
+        body = body.child(self.programmer_bar());
         body = body.children(self.tab_page(window, cx));
         body = body.child(self.combo(
             "mode",

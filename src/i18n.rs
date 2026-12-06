@@ -273,6 +273,8 @@ mod tests {
             "Erase, program and verify (CRC) OK",
             "USB access to the programmers is not set up",
             "Code {} - No chip selected",
+            "Programmer: not connected",
+            "Chip: not detected",
         ] {
             assert!(keys.contains(en), "{en}");
         }

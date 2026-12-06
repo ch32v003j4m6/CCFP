@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Status bar under the tabs: whether a programmer is connected, its type and ID (or that it is
+  connected without USB access), and whether it sees a chip.
 - The SmartRF04EB clone (`11A0:EB20`) reports a CC2530 even with no chip connected. The device
   list now asks the chip itself (debug mode and status, then lets it run) and shows "N/A" when no
   chip answers; a clone without a chip is looked at again every 3 seconds, so a chip connected
