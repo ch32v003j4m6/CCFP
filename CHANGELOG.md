@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The "Write protect" list is as wide as its longest item, so "Code 7 - No chip selected" and its
+  translations are no longer cut off.
+
 ## 0.1.1
 
 - Status bar under the tabs: whether a programmer is connected, its type and ID (or that it is

@@ -716,10 +716,19 @@ impl Prog {
         if pages {
             v.push(self.field(Field::LockPages, dx(313.) + RS, dy(233.), dx(130.)));
         } else {
+            // As wide as the longest item ("Code 7 - No chip selected" and
+            // its translations), within the page.
+            let items = write_protect_items(chip);
+            let x = dx(313.) + RS;
+            let longest = items
+                .iter()
+                .map(|i| text_width(window, i))
+                .fold(0., f32::max);
+            let w = (longest + 46.).max(dx(104.)).min(R - x);
             v.push(self.combo(
                 "write-protect",
-                (dx(313.) + RS, dy(233.), dx(104.)),
-                write_protect_items(chip),
+                (x, dy(233.), w),
+                items,
                 Some(self.write_protect),
                 enabled,
                 window,
