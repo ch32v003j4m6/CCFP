@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - Status bar under the tabs: whether a programmer is connected, its type and ID (or that it is
   connected without USB access), and whether it sees a chip.

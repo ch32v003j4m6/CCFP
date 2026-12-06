@@ -64,7 +64,7 @@ of rusb.
 
 ```sh
 packaging/build-appimage.sh /path/to/appimagetool-x86_64.AppImage
-./dist/CC_Flash_Programmer-0.1.0-x86_64.AppImage
+./dist/CC_Flash_Programmer-0.1.1-x86_64.AppImage
 ```
 
 The script builds the release binary and adds the desktop entry and the icon
