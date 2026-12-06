@@ -1,0 +1,37 @@
+[package]
+name = "cc-flash-prog"
+description = "CC Flash Programmer for Linux: programs TI CC-series chips through a CC Debugger or a SmartRF04/05 evaluation board, with a GPUI interface and a built-in cc-tool engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "cc-flash-prog"
+path = "src/main.rs"
+
+[dependencies]
+cc-tool = { path = "crates/cc-tool" }
+# GPUI from the Zed repository, pinned.
+gpui = { git = "https://github.com/zed-industries/zed", rev = "0df3247a974614936f54feb8eab682ba61ced894", default-features = false, features = ["font-kit", "wayland"] }
+gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "0df3247a974614936f54feb8eab682ba61ced894", default-features = false, features = ["font-kit", "wayland"] }
+unicode-segmentation = "1"
+ashpd = { version = "0.13", default-features = false, features = ["async-io", "file_chooser", "wayland", "raw_handle"] }
+raw-window-handle = "0.6"
+url = "2"
+
+[workspace]
+members = [".", "crates/cc-tool"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "GPL-2.0-only"
+rust-version = "1.88"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2

@@ -1,0 +1,533 @@
+# CC Flash Programmer: Español (es).
+# EN:> the English text, ES:> its translation; \n is a line break.
+
+EN:>What do you want to program?
+ES:>¿Qué desea programar?
+
+EN:>Program CCxxxx SoC or MSP430
+ES:>Programar SoC CCxxxx o MSP430
+
+EN:>Program Evaluation Board
+ES:>Programar placa de evaluación
+
+EN:>System-on-Chip
+ES:>Sistema en chip
+
+EN:>EB Application (USB)
+ES:>Aplicación EB (USB)
+
+EN:>EB application (serial)
+ES:>Aplicación EB (serie)
+
+EN:>EB bootloader
+ES:>Cargador EB
+
+EN:>Update EB Firmware
+ES:>Actualizar firmware EB
+
+EN:>Interface:
+ES:>Velocidad:
+
+EN:>Fast
+ES:>Rápida
+
+EN:>Slow
+ES:>Lenta
+
+EN:>Serial port:
+ES:>Puerto serie:
+
+EN:>Device:
+ES:>Dispositivo:
+
+EN:>Refresh
+ES:>Actualizar
+
+EN:>EB ID
+ES:>ID EB
+
+EN:>Chip type
+ES:>Chip
+
+EN:>EB type
+ES:>Tipo EB
+
+EN:>EB firmware ID
+ES:>ID firmware
+
+EN:>EB firmware rev
+ES:>Rev. firmware
+
+EN:>Status
+ES:>Estado
+
+EN:>Port Name
+ES:>Puerto
+
+EN:>Device Name
+ES:>Dispositivo
+
+EN:>Flash image:
+ES:>Imagen:
+
+EN:>Change
+ES:>Cambiar
+
+EN:>bytes at 0x
+ES:>bytes en 0x
+
+EN:>to
+ES:>a
+
+EN:>Read IEEE
+ES:>Leer
+
+EN:>Write IEEE
+ES:>Escribir
+
+EN:>Location
+ES:>Dirección IEEE
+
+EN:>Primary
+ES:>Fábrica
+
+EN:>Secondary
+ES:>Propia
+
+EN:>Retain IEEE address when reprogramming the chip
+ES:>Conservar la dirección IEEE al reprogramar el chip
+
+EN:>Copy IEEE address
+ES:>Copiar dirección IEEE
+
+EN:>View Info Page
+ES:>Página Info
+
+EN:>Actions
+ES:>Acciones
+
+EN:>Erase
+ES:>Borrar
+
+EN:>Erase and program
+ES:>Borrar y grabar
+
+EN:>Erase, program and verify
+ES:>Borrar, grabar y verificar
+
+EN:>Append and verify
+ES:>Añadir y verificar
+
+EN:>Verify against hex-file
+ES:>Verificar con archivo hex
+
+EN:>Read flash into hex-file
+ES:>Leer flash a archivo hex
+
+EN:>Flash lock (effective after program/append):
+ES:>Bloqueo de flash (tras grabar/añadir):
+
+EN:>Write protect:
+ES:>Protección:
+
+EN:>Write protect boot block
+ES:>Proteger el bloque de arranque
+
+EN:>Block debug commands (incl. read access)
+ES:>Bloquear comandos de depuración (y lectura)
+
+EN:>NB: Cannot "Append and verify" when set!
+ES:>Nota: impide «Añadir y verificar».
+
+EN:>Board identification:
+ES:>Identificación de la placa:
+
+EN:>ID Number: 
+ES:>Número ID:
+
+EN:>Auto-increment ID number
+ES:>Incrementar el número ID
+
+EN:>Perform actions
+ES:>Ejecutar acciones
+
+EN:>Notice:
+ES:>Nota:
+
+EN:>CC Flash Programmer is not recommended for use with MSP and CC430 devices.
+ES:>CC Flash Programmer no se recomienda para dispositivos MSP y CC430.
+
+EN:>It is recommended to use the MSP Flasher Command Line Programmer with MSP and CC430 devices: http://www.ti.com/tool/msp430-flasher
+ES:>Para dispositivos MSP y CC430 se recomienda el programador de línea de comandos MSP Flasher: http://www.ti.com/tool/msp430-flasher
+
+EN:>F-128 (adr: 0x1FFF8)
+ES:>F-128 (dir.: 0x1FFF8)
+
+EN:>F-64 (adr: 0xFFF8)
+ES:>F-64 (dir.: 0xFFF8)
+
+EN:>F-32 (adr: 0x7FF8)
+ES:>F-32 (dir.: 0x7FF8)
+
+EN:>32 kB - All pages
+ES:>32 kB – todas las páginas
+
+EN:>128 kB - All pages
+ES:>128 kB – todas las páginas
+
+EN:>Upper 64 kB - pages 32-63
+ES:>64 kB superiores – págs. 32-63
+
+EN:>Upper 32 kB - pages 48-63
+ES:>32 kB superiores – págs. 48-63
+
+EN:>Upper 24 kB - pages 8-31
+ES:>24 kB superiores – págs. 8-31
+
+EN:>Upper 16 kB - pages 16-31
+ES:>16 kB superiores – págs. 16-31
+
+EN:>Upper 16 kB - pages 56-63
+ES:>16 kB superiores – págs. 56-63
+
+EN:>Upper 8 kB - pages 24-31
+ES:>8 kB superiores – págs. 24-31
+
+EN:>Upper 8 kB - pages 60-63
+ES:>8 kB superiores – págs. 60-63
+
+EN:>Upper 4 kB - pages 28-31
+ES:>4 kB superiores – págs. 28-31
+
+EN:>Upper 4 kB - pages 62-63
+ES:>4 kB superiores – págs. 62-63
+
+EN:>Upper 2 kB - pages 30-31
+ES:>2 kB superiores – págs. 30-31
+
+EN:>Upper 2 kB - page 63
+ES:>2 kB superiores – pág. 63
+
+EN:>Upper 1 kB - page 31
+ES:>1 kB superior – pág. 31
+
+EN:>No upper pages
+ES:>Sin páginas superiores
+
+EN:>Code {} - No chip selected
+ES:>Código {} – ningún chip
+
+EN:>Language
+ES:>Idioma
+
+EN:>e.g. 0-3, 120-126
+ES:>p. ej. 0-3, 120-126
+
+EN:>Flash pages to protect against writing and erasing: numbers and ranges from 0, separated by commas, for example 0-3, 120-126. A page is 2 KB (page = address / 2048): F256 has pages 0-127, F128 0-63, F64 0-31, F32 0-15. Empty: no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it. The last page holds the lock bits and the own IEEE address.
+ES:>Páginas de flash protegidas contra escritura y borrado: números y rangos desde 0, separados por comas, por ejemplo 0-3, 120-126. Una página tiene 2 kB (página = dirección / 2048): F256 tiene las páginas 0-127, F128 0-63, F64 0-31, F32 0-15. Vacío: sin protección. El bloqueo lo escriben las acciones que graban el chip, y solo «Borrar» (todo el chip) lo quita. La última página guarda los bits de bloqueo y la dirección IEEE propia.
+
+EN:>The upper part of flash to protect against writing and erasing. "No upper pages": no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it.
+ES:>La parte superior de la flash protegida contra escritura y borrado. «Sin páginas superiores»: sin protección. El bloqueo lo escriben las acciones que graban el chip, y solo «Borrar» (todo el chip) lo quita.
+
+EN:>Also protects the boot block at the start of flash against writing and erasing.
+ES:>Protege además contra escritura y borrado el bloque de arranque al inicio de la flash.
+
+EN:>Blocks the debug interface: the chip can no longer be read or programmed (protection against copying), so "Append and verify" is impossible. Only "Erase" (the whole chip) unlocks it.
+ES:>Bloquea la interfaz de depuración: el chip ya no se puede leer ni programar (protección contra copia), por lo que «Añadir y verificar» es imposible. Solo «Borrar» (todo el chip) lo desbloquea.
+
+EN:>Speed of the debug interface (DC/DD lines) between the programmer and the chip. Slow helps with long wires, noise and communication errors. The SmartRF04EB clone (11A0:EB20) sets its own speed and ignores this.
+ES:>Velocidad de la interfaz de depuración (líneas DC/DD) entre el programador y el chip. La lenta ayuda con cables largos, ruido y errores de comunicación. El clon SmartRF04EB (11A0:EB20) fija su propia velocidad e ignora este ajuste.
+
+EN:>Factory IEEE address: written by TI into the chip's information page. It is unique and read-only.
+ES:>Dirección IEEE de fábrica: TI la escribe en la página de información del chip. Es única y de solo lectura.
+
+EN:>Own IEEE address: kept in flash, in the last 8 bytes before the lock bits. It can be written. Z-Stack uses it instead of the factory address when it is set (not FF FF FF FF FF FF FF FF).
+ES:>Dirección IEEE propia: se guarda en la flash, en los últimos 8 bytes antes de los bits de bloqueo. Se puede escribir. Z-Stack la usa en lugar de la de fábrica si está definida (no FF FF FF FF FF FF FF FF).
+
+EN:>Reads the IEEE address of the chip from the selected location.
+ES:>Lee la dirección IEEE del chip desde la ubicación elegida.
+
+EN:>Writes the IEEE address of the field into the chip. Only the own (secondary) address can be written.
+ES:>Escribe en el chip la dirección IEEE del campo. Solo se puede escribir la dirección propia.
+
+EN:>Reads the own (secondary) IEEE address before the chip is erased and writes it back after programming, so the new firmware keeps it.
+ES:>Lee la dirección IEEE propia antes de borrar el chip y la vuelve a escribir después de grabar, para que el nuevo firmware la conserve.
+
+EN:>The flash size of the CC2430/CC2431: it sets the flash address of the IEEE address.
+ES:>El tamaño de flash del CC2430/CC2431: de él depende en qué dirección de la flash está la dirección IEEE.
+
+EN:>Information Page
+ES:>Página de información
+
+EN:>Read
+ES:>Leer
+
+EN:>Write 
+ES:>Escribir
+
+EN:>Exit
+ES:>Cerrar
+
+EN:>Are you sure you want to disable erase or write to the Information Page?\nWhen this bit (bit 0) is cleared, it will be impossible to change the Information Page after next reset.
+ES:>¿Seguro que desea impedir el borrado y la escritura de la página de información?\nCuando este bit (bit 0) está borrado, la página de información no se podrá cambiar tras el siguiente reinicio.
+
+EN:>Writing the Information Page is not supported by the cc-tool programmer back end.
+ES:>El programador cc-tool no admite escribir la página de información.
+
+EN:>OK
+ES:>Aceptar
+
+EN:>Yes
+ES:>Sí
+
+EN:>No
+ES:>No
+
+EN:>Open
+ES:>Abrir
+
+EN:>Hex files (*.hex)
+ES:>Archivos hex (*.hex)
+
+EN:>All files (*.*)
+ES:>Todos los archivos (*.*)
+
+EN:>The file dialog could not be opened: {}\n\nThe file name can be typed into the "Flash image" field.
+ES:>No se pudo abrir el diálogo de archivos: {}\n\nEl nombre del archivo se puede escribir en el campo «Imagen».
+
+EN:>COM{} : serial programming is not supported by the cc-tool back end
+ES:>COM{}: cc-tool no admite la programación por puerto serie
+
+EN:>No device selected
+ES:>Ningún dispositivo seleccionado
+
+EN:>Programming of the {} application over USB is not supported
+ES:>No se admite programar la aplicación {} por USB
+
+EN:>Could not open HEX file
+ES:>No se pudo abrir el archivo HEX
+
+EN:>Change parameters are wrong (see marked fields)
+ES:>Parámetros de cambio erróneos (vea los campos marcados)
+
+EN:>IEEE MAC address update failed
+ES:>Error al escribir la dirección MAC IEEE
+
+EN:>Communication error with {}
+ES:>Error de comunicación con {}
+
+EN:>Could not access the hardware (it is possibly in use by other application)
+ES:>No se pudo acceder al hardware (quizá lo usa otro programa)
+
+EN:>No System-on-Chip was detected
+ES:>No se detectó ningún sistema en chip
+
+EN:>Unsupported chip type
+ES:>Tipo de chip no admitido
+
+EN:>Debug interface locked! (Erase chip to unlock it)
+ES:>¡Interfaz de depuración bloqueada! (Borre el chip para desbloquearla)
+
+EN:>Reading IEEE MAC address...
+ES:>Leyendo la dirección MAC IEEE...
+
+EN:>Reading of IEEE MAC address failed
+ES:>Error al leer la dirección MAC IEEE
+
+EN:>IEEE MAC address read successfully
+ES:>Dirección MAC IEEE leída
+
+EN:>Writing IEEE address...
+ES:>Escribiendo la dirección IEEE...
+
+EN:>Cannot update IEEE MAC address in read-only memory
+ES:>No se puede cambiar la dirección MAC IEEE en memoria de solo lectura
+
+EN:>IEEE MAC address written successfully to chip
+ES:>Dirección MAC IEEE escrita en el chip
+
+EN:>Writing lock bits failed ({})
+ES:>Error al escribir los bits de bloqueo ({})
+
+EN:>Unknown file format - use Intel HEX (.hex)
+ES:>Formato de archivo desconocido: use Intel HEX (.hex)
+
+EN:>HEX file content at address 0x{} exceeds chip's {} kB flash size
+ES:>El contenido HEX en la dirección 0x{} excede la flash del chip ({} kB)
+
+EN:>Chip is locked! Not able to read IEEE address. (Uncheck the "Retain IEEE address" option.)
+ES:>¡Chip bloqueado! No se puede leer la dirección IEEE. (Desmarque «Conservar la dirección IEEE».)
+
+EN:>Retaining IEEE MAC address from chip...
+ES:>Conservando la dirección MAC IEEE del chip...
+
+EN:>Erasing entire flash...
+ES:>Borrando toda la flash...
+
+EN:>Flash erase failed
+ES:>Error al borrar la flash
+
+EN:>Modifying flash image with IEEE MAC addr...
+ES:>Insertando la dirección MAC IEEE en la imagen...
+
+EN:>Modification of flash image failed
+ES:>Error al modificar la imagen
+
+EN:>Programming flash...
+ES:>Grabando la flash...
+
+EN:>Flash programming failed
+ES:>Error al grabar la flash
+
+EN:>Verifying flash (pagewise CRC check)...
+ES:>Verificando la flash (CRC por páginas)...
+
+EN:>Verifying flash (bytewise check)...
+ES:>Verificando la flash (byte a byte)...
+
+EN:>Flash verification failed
+ES:>La verificación de la flash falló
+
+EN:>Locking Debug Commands...
+ES:>Bloqueando los comandos de depuración...
+
+EN:>Locking flash...
+ES:>Bloqueando la flash...
+
+EN:>Writing lock bits failed
+ES:>Error al escribir los bits de bloqueo
+
+EN:>Reading flash...
+ES:>Leyendo la flash...
+
+EN:>Flash read failed
+ES:>Error al leer la flash
+
+EN:>Could not write to HEX file
+ES:>No se pudo escribir el archivo HEX
+
+EN:>Some actions were not performed (remaining flags=0x{})
+ES:>Algunas acciones no se realizaron (indicadores restantes=0x{})
+
+EN:>No actions performed
+ES:>No se realizó ninguna acción
+
+EN:>Chip erased OK
+ES:>Chip borrado
+
+EN:>Programming of chip OK
+ES:>Chip grabado
+
+EN:>Erase and program OK
+ES:>Borrado y grabación correctos
+
+EN:>Verify against file OK
+ES:>Verificación con el archivo correcta
+
+EN:>Append and verify OK
+ES:>Añadido y verificación correctos
+
+EN:>Erase, program and verify OK
+ES:>Borrado, grabación y verificación correctos
+
+EN:>Verify (CRC) against file OK
+ES:>Verificación (CRC) con el archivo correcta
+
+EN:>Program and verify (CRC) OK
+ES:>Grabación y verificación (CRC) correctas
+
+EN:>Erase, program and verify (CRC) OK
+ES:>Borrado, grabación y verificación (CRC) correctos
+
+EN:>Flash read OK
+ES:>Flash leída
+
+EN:>Unknown
+ES:>Desconocido
+
+EN:>No udev rule gives this user access to:
+ES:>Ninguna regla udev da a este usuario acceso a:
+
+EN:>These programmers are connected but cannot be opened:
+ES:>Estos programadores están conectados pero no se pueden abrir:
+
+EN:>No USB access to {} (udev rule missing)
+ES:>Sin acceso USB a {} (falta la regla udev)
+
+EN:>USB access to the programmers is not set up
+ES:>El acceso USB a los programadores no está configurado
+
+EN:>{}\n\nWithout it a connected programmer is not listed. Install the rule {}? The system asks for the administrator password.
+ES:>{}\n\nSin ella, un programador conectado no aparece en la lista. ¿Instalar la regla {}? El sistema pedirá la contraseña de administrador.
+
+EN:>Install
+ES:>Instalar
+
+EN:>Not now
+ES:>Ahora no
+
+EN:>Installing the udev rule...
+ES:>Instalando la regla udev...
+
+EN:>The udev rule is installed
+ES:>La regla udev está instalada
+
+EN:>USB access to the programmers is set up
+ES:>El acceso USB a los programadores está configurado
+
+EN:>The rule {} is installed. If a programmer is still not listed, plug it in again.
+ES:>La regla {} está instalada. Si un programador sigue sin aparecer, vuelva a conectarlo.
+
+EN:>The udev rule was not installed
+ES:>La regla udev no se instaló
+
+EN:>The udev rule could not be installed:\n{}
+ES:>No se pudo instalar la regla udev:\n{}
+
+EN:>Install it in a terminal with these commands:\n\n{}
+ES:>Instálela en un terminal con estos comandos:\n\n{}
+
+EN:>Copy commands
+ES:>Copiar comandos
+
+EN:>USB access rule: installed
+ES:>Regla de acceso USB: instalada
+
+EN:>USB access rule: not installed
+ES:>Regla de acceso USB: no instalada
+
+EN:>Install USB access rule…
+ES:>Instalar la regla de acceso USB…
+
+EN:>Remove USB access rule…
+ES:>Quitar la regla de acceso USB…
+
+EN:>Remove the USB access rule?
+ES:>¿Quitar la regla de acceso USB?
+
+EN:>The file {} will be deleted. Then the programmers can only be opened by root. The system asks for the administrator password.
+ES:>Se borrará el archivo {}. Después solo root podrá abrir los programadores. El sistema pedirá la contraseña de administrador.
+
+EN:>Remove
+ES:>Quitar
+
+EN:>Cancel
+ES:>Cancelar
+
+EN:>Removing the udev rule...
+ES:>Quitando la regla udev...
+
+EN:>The udev rule is removed
+ES:>La regla udev se ha quitado
+
+EN:>The udev rule was not removed
+ES:>La regla udev no se quitó
+
+EN:>The udev rule could not be removed:\n{}
+ES:>No se pudo quitar la regla udev:\n{}
+
+EN:>Remove it in a terminal with these commands:\n\n{}
+ES:>Quítela en un terminal con estos comandos:\n\n{}
+
+EN:>Main menu
+ES:>Menú principal

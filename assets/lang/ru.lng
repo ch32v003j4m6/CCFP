@@ -1,0 +1,533 @@
+# CC Flash Programmer: Русский (ru).
+# EN:> the English text, RU:> its translation; \n is a line break.
+
+EN:>What do you want to program?
+RU:>Что программировать?
+
+EN:>Program CCxxxx SoC or MSP430
+RU:>Программировать SoC CCxxxx или MSP430
+
+EN:>Program Evaluation Board
+RU:>Программировать отладочную плату
+
+EN:>System-on-Chip
+RU:>Система на кристалле
+
+EN:>EB Application (USB)
+RU:>Приложение EB (USB)
+
+EN:>EB application (serial)
+RU:>Приложение EB (COM)
+
+EN:>EB bootloader
+RU:>Загрузчик EB
+
+EN:>Update EB Firmware
+RU:>Обновить прошивку EB
+
+EN:>Interface:
+RU:>Скорость:
+
+EN:>Fast
+RU:>Быстрая
+
+EN:>Slow
+RU:>Медленная
+
+EN:>Serial port:
+RU:>COM-порт:
+
+EN:>Device:
+RU:>Устройство:
+
+EN:>Refresh
+RU:>Обновить
+
+EN:>EB ID
+RU:>ID EB
+
+EN:>Chip type
+RU:>Чип
+
+EN:>EB type
+RU:>Тип EB
+
+EN:>EB firmware ID
+RU:>ID прошивки
+
+EN:>EB firmware rev
+RU:>Версия прошивки
+
+EN:>Status
+RU:>Состояние
+
+EN:>Port Name
+RU:>Порт
+
+EN:>Device Name
+RU:>Устройство
+
+EN:>Flash image:
+RU:>Прошивка:
+
+EN:>Change
+RU:>Правка
+
+EN:>bytes at 0x
+RU:>байт с 0x
+
+EN:>to
+RU:>на
+
+EN:>Read IEEE
+RU:>Чтение
+
+EN:>Write IEEE
+RU:>Запись
+
+EN:>Location
+RU:>Адрес IEEE
+
+EN:>Primary
+RU:>Заводской
+
+EN:>Secondary
+RU:>Свой
+
+EN:>Retain IEEE address when reprogramming the chip
+RU:>Сохранять адрес IEEE при перепрограммировании чипа
+
+EN:>Copy IEEE address
+RU:>Копировать адрес IEEE
+
+EN:>View Info Page
+RU:>Страница Info
+
+EN:>Actions
+RU:>Действия
+
+EN:>Erase
+RU:>Стереть
+
+EN:>Erase and program
+RU:>Стереть и записать
+
+EN:>Erase, program and verify
+RU:>Стереть, записать, сверить
+
+EN:>Append and verify
+RU:>Дописать и сверить
+
+EN:>Verify against hex-file
+RU:>Сверить с hex-файлом
+
+EN:>Read flash into hex-file
+RU:>Прочитать в hex-файл
+
+EN:>Flash lock (effective after program/append):
+RU:>Блокировка флеш-памяти (после записи):
+
+EN:>Write protect:
+RU:>Защита:
+
+EN:>Write protect boot block
+RU:>Защитить загрузочный блок
+
+EN:>Block debug commands (incl. read access)
+RU:>Запретить отладочные команды (и чтение)
+
+EN:>NB: Cannot "Append and verify" when set!
+RU:>Внимание: тогда «Дописать и сверить» нельзя!
+
+EN:>Board identification:
+RU:>Идентификация платы:
+
+EN:>ID Number: 
+RU:>Номер ID:
+
+EN:>Auto-increment ID number
+RU:>Автоувеличение номера ID
+
+EN:>Perform actions
+RU:>Выполнить действия
+
+EN:>Notice:
+RU:>Примечание:
+
+EN:>CC Flash Programmer is not recommended for use with MSP and CC430 devices.
+RU:>CC Flash Programmer не рекомендуется для устройств MSP и CC430.
+
+EN:>It is recommended to use the MSP Flasher Command Line Programmer with MSP and CC430 devices: http://www.ti.com/tool/msp430-flasher
+RU:>Для устройств MSP и CC430 рекомендуется программатор командной строки MSP Flasher: http://www.ti.com/tool/msp430-flasher
+
+EN:>F-128 (adr: 0x1FFF8)
+RU:>F-128 (адр.: 0x1FFF8)
+
+EN:>F-64 (adr: 0xFFF8)
+RU:>F-64 (адр.: 0xFFF8)
+
+EN:>F-32 (adr: 0x7FF8)
+RU:>F-32 (адр.: 0x7FF8)
+
+EN:>32 kB - All pages
+RU:>32 КБ — все страницы
+
+EN:>128 kB - All pages
+RU:>128 КБ — все страницы
+
+EN:>Upper 64 kB - pages 32-63
+RU:>Верхние 64 КБ — стр. 32-63
+
+EN:>Upper 32 kB - pages 48-63
+RU:>Верхние 32 КБ — стр. 48-63
+
+EN:>Upper 24 kB - pages 8-31
+RU:>Верхние 24 КБ — стр. 8-31
+
+EN:>Upper 16 kB - pages 16-31
+RU:>Верхние 16 КБ — стр. 16-31
+
+EN:>Upper 16 kB - pages 56-63
+RU:>Верхние 16 КБ — стр. 56-63
+
+EN:>Upper 8 kB - pages 24-31
+RU:>Верхние 8 КБ — стр. 24-31
+
+EN:>Upper 8 kB - pages 60-63
+RU:>Верхние 8 КБ — стр. 60-63
+
+EN:>Upper 4 kB - pages 28-31
+RU:>Верхние 4 КБ — стр. 28-31
+
+EN:>Upper 4 kB - pages 62-63
+RU:>Верхние 4 КБ — стр. 62-63
+
+EN:>Upper 2 kB - pages 30-31
+RU:>Верхние 2 КБ — стр. 30-31
+
+EN:>Upper 2 kB - page 63
+RU:>Верхние 2 КБ — стр. 63
+
+EN:>Upper 1 kB - page 31
+RU:>Верхний 1 КБ — стр. 31
+
+EN:>No upper pages
+RU:>Без верхних страниц
+
+EN:>Code {} - No chip selected
+RU:>Код {} — чип не выбран
+
+EN:>Language
+RU:>Язык
+
+EN:>e.g. 0-3, 120-126
+RU:>напр. 0-3, 120-126
+
+EN:>Flash pages to protect against writing and erasing: numbers and ranges from 0, separated by commas, for example 0-3, 120-126. A page is 2 KB (page = address / 2048): F256 has pages 0-127, F128 0-63, F64 0-31, F32 0-15. Empty: no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it. The last page holds the lock bits and the own IEEE address.
+RU:>Страницы флеш-памяти, защищаемые от записи и стирания: номера и диапазоны от 0 через запятую, например 0-3, 120-126. Страница — 2 КБ (страница = адрес / 2048): у F256 страницы 0-127, у F128 0-63, у F64 0-31, у F32 0-15. Пусто — без защиты. Защита записывается действиями, которые записывают прошивку, а снимается только действием «Стереть» (весь чип). На последней странице лежат биты блокировки и свой адрес IEEE.
+
+EN:>The upper part of flash to protect against writing and erasing. "No upper pages": no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it.
+RU:>Верхняя часть флеш-памяти, защищаемая от записи и стирания. «Без верхних страниц» — без защиты. Защита записывается действиями, которые записывают прошивку, а снимается только действием «Стереть» (весь чип).
+
+EN:>Also protects the boot block at the start of flash against writing and erasing.
+RU:>Дополнительно защищает от записи и стирания загрузочный блок в начале флеш-памяти.
+
+EN:>Blocks the debug interface: the chip can no longer be read or programmed (protection against copying), so "Append and verify" is impossible. Only "Erase" (the whole chip) unlocks it.
+RU:>Блокирует отладочный интерфейс: чип больше нельзя прочитать и перепрограммировать (защита от копирования), поэтому «Дописать и сверить» невозможно. Снимается только действием «Стереть» (весь чип).
+
+EN:>Speed of the debug interface (DC/DD lines) between the programmer and the chip. Slow helps with long wires, noise and communication errors. The SmartRF04EB clone (11A0:EB20) sets its own speed and ignores this.
+RU:>Скорость отладочного интерфейса (линии DC/DD) между программатором и чипом. Медленная помогает при длинных проводах, помехах и ошибках связи. Клон SmartRF04EB (11A0:EB20) задаёт скорость сам и эту настройку не учитывает.
+
+EN:>Factory IEEE address: written by TI into the chip's information page. It is unique and read-only.
+RU:>Заводской адрес IEEE: записан TI в информационную страницу чипа. Он уникален и доступен только для чтения.
+
+EN:>Own IEEE address: kept in flash, in the last 8 bytes before the lock bits. It can be written. Z-Stack uses it instead of the factory address when it is set (not FF FF FF FF FF FF FF FF).
+RU:>Свой адрес IEEE: хранится во флеш-памяти, в последних 8 байтах перед битами блокировки. Его можно записать. Z-Stack использует его вместо заводского, если он задан (не FF FF FF FF FF FF FF FF).
+
+EN:>Reads the IEEE address of the chip from the selected location.
+RU:>Читает адрес IEEE из чипа: заводской или свой, как выбрано.
+
+EN:>Writes the IEEE address of the field into the chip. Only the own (secondary) address can be written.
+RU:>Записывает адрес IEEE из поля в чип. Записать можно только свой адрес, заводской — только для чтения.
+
+EN:>Reads the own (secondary) IEEE address before the chip is erased and writes it back after programming, so the new firmware keeps it.
+RU:>Перед стиранием чипа читает свой адрес IEEE и после записи прошивки возвращает его на место, чтобы он не потерялся.
+
+EN:>The flash size of the CC2430/CC2431: it sets the flash address of the IEEE address.
+RU:>Объём флеш-памяти CC2430/CC2431: от него зависит, по какому адресу во флеш-памяти лежит адрес IEEE.
+
+EN:>Information Page
+RU:>Информационная страница
+
+EN:>Read
+RU:>Прочитать
+
+EN:>Write 
+RU:>Записать
+
+EN:>Exit
+RU:>Закрыть
+
+EN:>Are you sure you want to disable erase or write to the Information Page?\nWhen this bit (bit 0) is cleared, it will be impossible to change the Information Page after next reset.
+RU:>Вы уверены, что хотите запретить стирание и запись информационной страницы?\nКогда этот бит (бит 0) сброшен, информационную страницу будет нельзя изменить после следующего сброса.
+
+EN:>Writing the Information Page is not supported by the cc-tool programmer back end.
+RU:>Запись информационной страницы не поддерживается программатором cc-tool.
+
+EN:>OK
+RU:>ОК
+
+EN:>Yes
+RU:>Да
+
+EN:>No
+RU:>Нет
+
+EN:>Open
+RU:>Открыть
+
+EN:>Hex files (*.hex)
+RU:>Файлы hex (*.hex)
+
+EN:>All files (*.*)
+RU:>Все файлы (*.*)
+
+EN:>The file dialog could not be opened: {}\n\nThe file name can be typed into the "Flash image" field.
+RU:>Не удалось открыть диалог выбора файла: {}\n\nИмя файла можно ввести в поле «Прошивка».
+
+EN:>COM{} : serial programming is not supported by the cc-tool back end
+RU:>COM{}: программирование через COM-порт не поддерживается cc-tool
+
+EN:>No device selected
+RU:>Устройство не выбрано
+
+EN:>Programming of the {} application over USB is not supported
+RU:>Программирование приложения {} через USB не поддерживается
+
+EN:>Could not open HEX file
+RU:>Не удалось открыть HEX-файл
+
+EN:>Change parameters are wrong (see marked fields)
+RU:>Неверные параметры правки (см. отмеченные поля)
+
+EN:>IEEE MAC address update failed
+RU:>Не удалось записать MAC-адрес IEEE
+
+EN:>Communication error with {}
+RU:>Ошибка связи с {}
+
+EN:>Could not access the hardware (it is possibly in use by other application)
+RU:>Нет доступа к устройству (возможно, его использует другая программа)
+
+EN:>No System-on-Chip was detected
+RU:>Система на кристалле не обнаружена
+
+EN:>Unsupported chip type
+RU:>Неподдерживаемый тип чипа
+
+EN:>Debug interface locked! (Erase chip to unlock it)
+RU:>Отладочный интерфейс заблокирован! (Сотрите чип, чтобы разблокировать)
+
+EN:>Reading IEEE MAC address...
+RU:>Чтение MAC-адреса IEEE...
+
+EN:>Reading of IEEE MAC address failed
+RU:>Не удалось прочитать MAC-адрес IEEE
+
+EN:>IEEE MAC address read successfully
+RU:>MAC-адрес IEEE прочитан
+
+EN:>Writing IEEE address...
+RU:>Запись адреса IEEE...
+
+EN:>Cannot update IEEE MAC address in read-only memory
+RU:>MAC-адрес IEEE в памяти только для чтения изменить нельзя
+
+EN:>IEEE MAC address written successfully to chip
+RU:>MAC-адрес IEEE записан в чип
+
+EN:>Writing lock bits failed ({})
+RU:>Не удалось записать биты блокировки ({})
+
+EN:>Unknown file format - use Intel HEX (.hex)
+RU:>Неизвестный формат файла — используйте Intel HEX (.hex)
+
+EN:>HEX file content at address 0x{} exceeds chip's {} kB flash size
+RU:>Данные HEX-файла по адресу 0x{} выходят за флеш-память чипа ({} КБ)
+
+EN:>Chip is locked! Not able to read IEEE address. (Uncheck the "Retain IEEE address" option.)
+RU:>Чип заблокирован! Адрес IEEE прочитать нельзя. (Снимите флажок «Сохранять адрес IEEE».)
+
+EN:>Retaining IEEE MAC address from chip...
+RU:>Сохранение MAC-адреса IEEE из чипа...
+
+EN:>Erasing entire flash...
+RU:>Стирание всей флеш-памяти...
+
+EN:>Flash erase failed
+RU:>Не удалось стереть флеш-память
+
+EN:>Modifying flash image with IEEE MAC addr...
+RU:>Вставка MAC-адреса IEEE в прошивку...
+
+EN:>Modification of flash image failed
+RU:>Не удалось изменить прошивку
+
+EN:>Programming flash...
+RU:>Запись флеш-памяти...
+
+EN:>Flash programming failed
+RU:>Не удалось записать флеш-память
+
+EN:>Verifying flash (pagewise CRC check)...
+RU:>Проверка флеш-памяти (CRC по страницам)...
+
+EN:>Verifying flash (bytewise check)...
+RU:>Проверка флеш-памяти (побайтно)...
+
+EN:>Flash verification failed
+RU:>Проверка флеш-памяти не пройдена
+
+EN:>Locking Debug Commands...
+RU:>Блокировка отладочных команд...
+
+EN:>Locking flash...
+RU:>Блокировка флеш-памяти...
+
+EN:>Writing lock bits failed
+RU:>Не удалось записать биты блокировки
+
+EN:>Reading flash...
+RU:>Чтение флеш-памяти...
+
+EN:>Flash read failed
+RU:>Не удалось прочитать флеш-память
+
+EN:>Could not write to HEX file
+RU:>Не удалось записать HEX-файл
+
+EN:>Some actions were not performed (remaining flags=0x{})
+RU:>Часть действий не выполнена (оставшиеся флаги=0x{})
+
+EN:>No actions performed
+RU:>Действия не выполнены
+
+EN:>Chip erased OK
+RU:>Чип стёрт
+
+EN:>Programming of chip OK
+RU:>Чип записан
+
+EN:>Erase and program OK
+RU:>Стирание и запись выполнены
+
+EN:>Verify against file OK
+RU:>Сверка с файлом пройдена
+
+EN:>Append and verify OK
+RU:>Дописывание и сверка выполнены
+
+EN:>Erase, program and verify OK
+RU:>Стирание, запись и сверка выполнены
+
+EN:>Verify (CRC) against file OK
+RU:>Сверка (CRC) с файлом пройдена
+
+EN:>Program and verify (CRC) OK
+RU:>Запись и сверка (CRC) выполнены
+
+EN:>Erase, program and verify (CRC) OK
+RU:>Стирание, запись и сверка (CRC) выполнены
+
+EN:>Flash read OK
+RU:>Флеш-память прочитана
+
+EN:>Unknown
+RU:>Неизвестно
+
+EN:>No udev rule gives this user access to:
+RU:>Нет правила udev, дающего этому пользователю доступ к:
+
+EN:>These programmers are connected but cannot be opened:
+RU:>Эти программаторы подключены, но открыть их нельзя:
+
+EN:>No USB access to {} (udev rule missing)
+RU:>Нет доступа по USB к {} (нет правила udev)
+
+EN:>USB access to the programmers is not set up
+RU:>Доступ к программаторам по USB не настроен
+
+EN:>{}\n\nWithout it a connected programmer is not listed. Install the rule {}? The system asks for the administrator password.
+RU:>{}\n\nБез него подключённый программатор не появится в списке. Установить правило {}? Система запросит пароль администратора.
+
+EN:>Install
+RU:>Установить
+
+EN:>Not now
+RU:>Не сейчас
+
+EN:>Installing the udev rule...
+RU:>Установка правила udev...
+
+EN:>The udev rule is installed
+RU:>Правило udev установлено
+
+EN:>USB access to the programmers is set up
+RU:>Доступ к программаторам по USB настроен
+
+EN:>The rule {} is installed. If a programmer is still not listed, plug it in again.
+RU:>Правило {} установлено. Если программатора всё ещё нет в списке, подключите его заново.
+
+EN:>The udev rule was not installed
+RU:>Правило udev не установлено
+
+EN:>The udev rule could not be installed:\n{}
+RU:>Не удалось установить правило udev:\n{}
+
+EN:>Install it in a terminal with these commands:\n\n{}
+RU:>Установите его в терминале этими командами:\n\n{}
+
+EN:>Copy commands
+RU:>Копировать команды
+
+EN:>USB access rule: installed
+RU:>Правило доступа к USB: установлено
+
+EN:>USB access rule: not installed
+RU:>Правило доступа к USB: не установлено
+
+EN:>Install USB access rule…
+RU:>Установить правило доступа к USB…
+
+EN:>Remove USB access rule…
+RU:>Удалить правило доступа к USB…
+
+EN:>Remove the USB access rule?
+RU:>Удалить правило доступа к USB?
+
+EN:>The file {} will be deleted. Then the programmers can only be opened by root. The system asks for the administrator password.
+RU:>Файл {} будет удалён. После этого открывать программаторы сможет только root. Система запросит пароль администратора.
+
+EN:>Remove
+RU:>Удалить
+
+EN:>Cancel
+RU:>Отмена
+
+EN:>Removing the udev rule...
+RU:>Удаление правила udev...
+
+EN:>The udev rule is removed
+RU:>Правило udev удалено
+
+EN:>The udev rule was not removed
+RU:>Правило udev не удалено
+
+EN:>The udev rule could not be removed:\n{}
+RU:>Не удалось удалить правило udev:\n{}
+
+EN:>Remove it in a terminal with these commands:\n\n{}
+RU:>Удалите его в терминале этими командами:\n\n{}
+
+EN:>Main menu
+RU:>Главное меню

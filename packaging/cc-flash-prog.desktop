@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CC Flash Programmer
+Comment=Program CC-series chips through a CC Debugger or a SmartRF04/05 evaluation board
+Exec=cc-flash-prog
+Icon=cc-flash-prog
+Terminal=false
+Categories=Development;Electronics;
+Keywords=CC2530;CC2531;CC Debugger;SmartRF04EB;flash;programmer;
+StartupWMClass=cc-flash-prog

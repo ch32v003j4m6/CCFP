@@ -1,0 +1,17 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: sudo apt-get update && sudo apt-get install -y libwayland-dev libxkbcommon-dev libvulkan-dev libfontconfig-dev libfreetype-dev
+      - run: cargo build --locked --release
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            target/release/cc-flash-prog
+            target/release/cc-tool

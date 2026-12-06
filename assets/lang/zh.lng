@@ -1,0 +1,533 @@
+# CC Flash Programmer: 中文 (简体) (zh).
+# EN:> the English text, ZH:> its translation; \n is a line break.
+
+EN:>What do you want to program?
+ZH:>要编程什么？
+
+EN:>Program CCxxxx SoC or MSP430
+ZH:>编程 CCxxxx SoC 或 MSP430
+
+EN:>Program Evaluation Board
+ZH:>编程评估板
+
+EN:>System-on-Chip
+ZH:>片上系统
+
+EN:>EB Application (USB)
+ZH:>EB 应用 (USB)
+
+EN:>EB application (serial)
+ZH:>EB 应用 (串口)
+
+EN:>EB bootloader
+ZH:>EB 引导程序
+
+EN:>Update EB Firmware
+ZH:>更新 EB 固件
+
+EN:>Interface:
+ZH:>速度：
+
+EN:>Fast
+ZH:>快速
+
+EN:>Slow
+ZH:>慢速
+
+EN:>Serial port:
+ZH:>串口：
+
+EN:>Device:
+ZH:>设备：
+
+EN:>Refresh
+ZH:>刷新
+
+EN:>EB ID
+ZH:>EB ID
+
+EN:>Chip type
+ZH:>芯片
+
+EN:>EB type
+ZH:>EB 类型
+
+EN:>EB firmware ID
+ZH:>固件 ID
+
+EN:>EB firmware rev
+ZH:>固件版本
+
+EN:>Status
+ZH:>状态
+
+EN:>Port Name
+ZH:>端口
+
+EN:>Device Name
+ZH:>设备
+
+EN:>Flash image:
+ZH:>固件文件：
+
+EN:>Change
+ZH:>修改
+
+EN:>bytes at 0x
+ZH:>字节，地址 0x
+
+EN:>to
+ZH:>改为
+
+EN:>Read IEEE
+ZH:>读取
+
+EN:>Write IEEE
+ZH:>写入
+
+EN:>Location
+ZH:>IEEE 地址
+
+EN:>Primary
+ZH:>出厂
+
+EN:>Secondary
+ZH:>自定义
+
+EN:>Retain IEEE address when reprogramming the chip
+ZH:>重新编程芯片时保留 IEEE 地址
+
+EN:>Copy IEEE address
+ZH:>复制 IEEE 地址
+
+EN:>View Info Page
+ZH:>信息页
+
+EN:>Actions
+ZH:>操作
+
+EN:>Erase
+ZH:>擦除
+
+EN:>Erase and program
+ZH:>擦除并编程
+
+EN:>Erase, program and verify
+ZH:>擦除、编程并校验
+
+EN:>Append and verify
+ZH:>追加并校验
+
+EN:>Verify against hex-file
+ZH:>与 hex 文件比对
+
+EN:>Read flash into hex-file
+ZH:>读取闪存到 hex 文件
+
+EN:>Flash lock (effective after program/append):
+ZH:>闪存锁定（编程/追加后生效）：
+
+EN:>Write protect:
+ZH:>写保护：
+
+EN:>Write protect boot block
+ZH:>写保护引导块
+
+EN:>Block debug commands (incl. read access)
+ZH:>禁止调试命令（包括读取）
+
+EN:>NB: Cannot "Append and verify" when set!
+ZH:>注意：启用后无法“追加并校验”！
+
+EN:>Board identification:
+ZH:>板卡标识：
+
+EN:>ID Number: 
+ZH:>ID 编号：
+
+EN:>Auto-increment ID number
+ZH:>自动递增 ID 编号
+
+EN:>Perform actions
+ZH:>执行操作
+
+EN:>Notice:
+ZH:>注意：
+
+EN:>CC Flash Programmer is not recommended for use with MSP and CC430 devices.
+ZH:>不建议将 CC Flash Programmer 用于 MSP 和 CC430 器件。
+
+EN:>It is recommended to use the MSP Flasher Command Line Programmer with MSP and CC430 devices: http://www.ti.com/tool/msp430-flasher
+ZH:>对于 MSP 和 CC430 器件，建议使用命令行编程器 MSP Flasher：http://www.ti.com/tool/msp430-flasher
+
+EN:>F-128 (adr: 0x1FFF8)
+ZH:>F-128（地址：0x1FFF8）
+
+EN:>F-64 (adr: 0xFFF8)
+ZH:>F-64（地址：0xFFF8）
+
+EN:>F-32 (adr: 0x7FF8)
+ZH:>F-32（地址：0x7FF8）
+
+EN:>32 kB - All pages
+ZH:>32 kB – 全部页
+
+EN:>128 kB - All pages
+ZH:>128 kB – 全部页
+
+EN:>Upper 64 kB - pages 32-63
+ZH:>高 64 kB – 第 32-63 页
+
+EN:>Upper 32 kB - pages 48-63
+ZH:>高 32 kB – 第 48-63 页
+
+EN:>Upper 24 kB - pages 8-31
+ZH:>高 24 kB – 第 8-31 页
+
+EN:>Upper 16 kB - pages 16-31
+ZH:>高 16 kB – 第 16-31 页
+
+EN:>Upper 16 kB - pages 56-63
+ZH:>高 16 kB – 第 56-63 页
+
+EN:>Upper 8 kB - pages 24-31
+ZH:>高 8 kB – 第 24-31 页
+
+EN:>Upper 8 kB - pages 60-63
+ZH:>高 8 kB – 第 60-63 页
+
+EN:>Upper 4 kB - pages 28-31
+ZH:>高 4 kB – 第 28-31 页
+
+EN:>Upper 4 kB - pages 62-63
+ZH:>高 4 kB – 第 62-63 页
+
+EN:>Upper 2 kB - pages 30-31
+ZH:>高 2 kB – 第 30-31 页
+
+EN:>Upper 2 kB - page 63
+ZH:>高 2 kB – 第 63 页
+
+EN:>Upper 1 kB - page 31
+ZH:>高 1 kB – 第 31 页
+
+EN:>No upper pages
+ZH:>不保护高位页
+
+EN:>Code {} - No chip selected
+ZH:>代码 {} – 未选择芯片
+
+EN:>Language
+ZH:>语言
+
+EN:>e.g. 0-3, 120-126
+ZH:>例如 0-3, 120-126
+
+EN:>Flash pages to protect against writing and erasing: numbers and ranges from 0, separated by commas, for example 0-3, 120-126. A page is 2 KB (page = address / 2048): F256 has pages 0-127, F128 0-63, F64 0-31, F32 0-15. Empty: no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it. The last page holds the lock bits and the own IEEE address.
+ZH:>防止写入和擦除的闪存页：从 0 开始的页号和范围，用逗号分隔，例如 0-3, 120-126。每页 2 kB（页号 = 地址 / 2048）：F256 有第 0-127 页，F128 有 0-63，F64 有 0-31，F32 有 0-15。留空：不保护。锁定由编程芯片的操作写入，只有“擦除”（整片）才能解除。最后一页存放锁定位和自定义 IEEE 地址。
+
+EN:>The upper part of flash to protect against writing and erasing. "No upper pages": no protection. The lock is written by the actions that program the chip, and only "Erase" (the whole chip) removes it.
+ZH:>防止写入和擦除的闪存高位部分。“不保护高位页”：不保护。锁定由编程芯片的操作写入，只有“擦除”（整片）才能解除。
+
+EN:>Also protects the boot block at the start of flash against writing and erasing.
+ZH:>另外保护闪存开头的引导块，防止写入和擦除。
+
+EN:>Blocks the debug interface: the chip can no longer be read or programmed (protection against copying), so "Append and verify" is impossible. Only "Erase" (the whole chip) unlocks it.
+ZH:>锁定调试接口：芯片将无法再读取或编程（防复制），因此无法“追加并校验”。只有“擦除”（整片）才能解锁。
+
+EN:>Speed of the debug interface (DC/DD lines) between the programmer and the chip. Slow helps with long wires, noise and communication errors. The SmartRF04EB clone (11A0:EB20) sets its own speed and ignores this.
+ZH:>编程器与芯片之间调试接口（DC/DD 线）的速度。慢速有助于应对长导线、干扰和通信错误。SmartRF04EB 仿制品（11A0:EB20）自行设定速度，忽略此设置。
+
+EN:>Factory IEEE address: written by TI into the chip's information page. It is unique and read-only.
+ZH:>出厂 IEEE 地址：由 TI 写入芯片的信息页，唯一且只读。
+
+EN:>Own IEEE address: kept in flash, in the last 8 bytes before the lock bits. It can be written. Z-Stack uses it instead of the factory address when it is set (not FF FF FF FF FF FF FF FF).
+ZH:>自定义 IEEE 地址：保存在闪存中锁定位之前的最后 8 个字节，可以写入。设置后（不为 FF FF FF FF FF FF FF FF），Z-Stack 会用它代替出厂地址。
+
+EN:>Reads the IEEE address of the chip from the selected location.
+ZH:>从所选位置读取芯片的 IEEE 地址。
+
+EN:>Writes the IEEE address of the field into the chip. Only the own (secondary) address can be written.
+ZH:>将字段中的 IEEE 地址写入芯片。只能写入自定义地址。
+
+EN:>Reads the own (secondary) IEEE address before the chip is erased and writes it back after programming, so the new firmware keeps it.
+ZH:>擦除芯片前读取自定义 IEEE 地址，编程后再写回，使新固件保留该地址。
+
+EN:>The flash size of the CC2430/CC2431: it sets the flash address of the IEEE address.
+ZH:>CC2430/CC2431 的闪存容量：它决定 IEEE 地址在闪存中的位置。
+
+EN:>Information Page
+ZH:>信息页
+
+EN:>Read
+ZH:>读取
+
+EN:>Write 
+ZH:>写入
+
+EN:>Exit
+ZH:>关闭
+
+EN:>Are you sure you want to disable erase or write to the Information Page?\nWhen this bit (bit 0) is cleared, it will be impossible to change the Information Page after next reset.
+ZH:>确定要禁止擦除和写入信息页吗？\n清除此位（位 0）后，下次复位后将无法再修改信息页。
+
+EN:>Writing the Information Page is not supported by the cc-tool programmer back end.
+ZH:>cc-tool 编程器不支持写入信息页。
+
+EN:>OK
+ZH:>确定
+
+EN:>Yes
+ZH:>是
+
+EN:>No
+ZH:>否
+
+EN:>Open
+ZH:>打开
+
+EN:>Hex files (*.hex)
+ZH:>Hex 文件 (*.hex)
+
+EN:>All files (*.*)
+ZH:>所有文件 (*.*)
+
+EN:>The file dialog could not be opened: {}\n\nThe file name can be typed into the "Flash image" field.
+ZH:>无法打开文件对话框：{}\n\n可以在“固件文件”字段中输入文件名。
+
+EN:>COM{} : serial programming is not supported by the cc-tool back end
+ZH:>COM{}：cc-tool 不支持串口编程
+
+EN:>No device selected
+ZH:>未选择设备
+
+EN:>Programming of the {} application over USB is not supported
+ZH:>不支持通过 USB 编程 {} 应用
+
+EN:>Could not open HEX file
+ZH:>无法打开 HEX 文件
+
+EN:>Change parameters are wrong (see marked fields)
+ZH:>修改参数有误（见标记的字段）
+
+EN:>IEEE MAC address update failed
+ZH:>写入 IEEE MAC 地址失败
+
+EN:>Communication error with {}
+ZH:>与 {} 通信出错
+
+EN:>Could not access the hardware (it is possibly in use by other application)
+ZH:>无法访问硬件（可能正被其他程序使用）
+
+EN:>No System-on-Chip was detected
+ZH:>未检测到片上系统
+
+EN:>Unsupported chip type
+ZH:>不支持的芯片类型
+
+EN:>Debug interface locked! (Erase chip to unlock it)
+ZH:>调试接口已锁定！（擦除芯片可解锁）
+
+EN:>Reading IEEE MAC address...
+ZH:>正在读取 IEEE MAC 地址...
+
+EN:>Reading of IEEE MAC address failed
+ZH:>读取 IEEE MAC 地址失败
+
+EN:>IEEE MAC address read successfully
+ZH:>已读取 IEEE MAC 地址
+
+EN:>Writing IEEE address...
+ZH:>正在写入 IEEE 地址...
+
+EN:>Cannot update IEEE MAC address in read-only memory
+ZH:>无法修改只读存储器中的 IEEE MAC 地址
+
+EN:>IEEE MAC address written successfully to chip
+ZH:>已将 IEEE MAC 地址写入芯片
+
+EN:>Writing lock bits failed ({})
+ZH:>写入锁定位失败（{}）
+
+EN:>Unknown file format - use Intel HEX (.hex)
+ZH:>未知文件格式 – 请使用 Intel HEX (.hex)
+
+EN:>HEX file content at address 0x{} exceeds chip's {} kB flash size
+ZH:>地址 0x{} 处的 HEX 内容超出芯片闪存容量（{} kB）
+
+EN:>Chip is locked! Not able to read IEEE address. (Uncheck the "Retain IEEE address" option.)
+ZH:>芯片已锁定！无法读取 IEEE 地址。（请取消勾选“保留 IEEE 地址”。）
+
+EN:>Retaining IEEE MAC address from chip...
+ZH:>正在保留芯片中的 IEEE MAC 地址...
+
+EN:>Erasing entire flash...
+ZH:>正在擦除整个闪存...
+
+EN:>Flash erase failed
+ZH:>擦除闪存失败
+
+EN:>Modifying flash image with IEEE MAC addr...
+ZH:>正在将 IEEE MAC 地址写入固件映像...
+
+EN:>Modification of flash image failed
+ZH:>修改固件映像失败
+
+EN:>Programming flash...
+ZH:>正在编程闪存...
+
+EN:>Flash programming failed
+ZH:>编程闪存失败
+
+EN:>Verifying flash (pagewise CRC check)...
+ZH:>正在校验闪存（按页 CRC）...
+
+EN:>Verifying flash (bytewise check)...
+ZH:>正在校验闪存（逐字节）...
+
+EN:>Flash verification failed
+ZH:>闪存校验失败
+
+EN:>Locking Debug Commands...
+ZH:>正在锁定调试命令...
+
+EN:>Locking flash...
+ZH:>正在锁定闪存...
+
+EN:>Writing lock bits failed
+ZH:>写入锁定位失败
+
+EN:>Reading flash...
+ZH:>正在读取闪存...
+
+EN:>Flash read failed
+ZH:>读取闪存失败
+
+EN:>Could not write to HEX file
+ZH:>无法写入 HEX 文件
+
+EN:>Some actions were not performed (remaining flags=0x{})
+ZH:>部分操作未执行（剩余标志=0x{}）
+
+EN:>No actions performed
+ZH:>未执行任何操作
+
+EN:>Chip erased OK
+ZH:>芯片已擦除
+
+EN:>Programming of chip OK
+ZH:>芯片已编程
+
+EN:>Erase and program OK
+ZH:>擦除并编程成功
+
+EN:>Verify against file OK
+ZH:>与文件比对成功
+
+EN:>Append and verify OK
+ZH:>追加并校验成功
+
+EN:>Erase, program and verify OK
+ZH:>擦除、编程并校验成功
+
+EN:>Verify (CRC) against file OK
+ZH:>与文件比对（CRC）成功
+
+EN:>Program and verify (CRC) OK
+ZH:>编程并校验（CRC）成功
+
+EN:>Erase, program and verify (CRC) OK
+ZH:>擦除、编程并校验（CRC）成功
+
+EN:>Flash read OK
+ZH:>闪存已读取
+
+EN:>Unknown
+ZH:>未知
+
+EN:>No udev rule gives this user access to:
+ZH:>没有 udev 规则授予此用户访问以下设备的权限：
+
+EN:>These programmers are connected but cannot be opened:
+ZH:>这些编程器已连接，但无法打开：
+
+EN:>No USB access to {} (udev rule missing)
+ZH:>无法通过 USB 访问 {}（缺少 udev 规则）
+
+EN:>USB access to the programmers is not set up
+ZH:>尚未设置编程器的 USB 访问权限
+
+EN:>{}\n\nWithout it a connected programmer is not listed. Install the rule {}? The system asks for the administrator password.
+ZH:>{}\n\n没有它，已连接的编程器不会出现在列表中。要安装规则 {} 吗？系统会要求输入管理员密码。
+
+EN:>Install
+ZH:>安装
+
+EN:>Not now
+ZH:>以后再说
+
+EN:>Installing the udev rule...
+ZH:>正在安装 udev 规则...
+
+EN:>The udev rule is installed
+ZH:>udev 规则已安装
+
+EN:>USB access to the programmers is set up
+ZH:>已设置编程器的 USB 访问权限
+
+EN:>The rule {} is installed. If a programmer is still not listed, plug it in again.
+ZH:>规则 {} 已安装。如果编程器仍未列出，请重新插入。
+
+EN:>The udev rule was not installed
+ZH:>udev 规则未安装
+
+EN:>The udev rule could not be installed:\n{}
+ZH:>无法安装 udev 规则：\n{}
+
+EN:>Install it in a terminal with these commands:\n\n{}
+ZH:>请在终端中用以下命令安装：\n\n{}
+
+EN:>Copy commands
+ZH:>复制命令
+
+EN:>USB access rule: installed
+ZH:>USB 访问规则：已安装
+
+EN:>USB access rule: not installed
+ZH:>USB 访问规则：未安装
+
+EN:>Install USB access rule…
+ZH:>安装 USB 访问规则…
+
+EN:>Remove USB access rule…
+ZH:>删除 USB 访问规则…
+
+EN:>Remove the USB access rule?
+ZH:>删除 USB 访问规则？
+
+EN:>The file {} will be deleted. Then the programmers can only be opened by root. The system asks for the administrator password.
+ZH:>将删除文件 {}。之后只有 root 才能打开编程器。系统会要求输入管理员密码。
+
+EN:>Remove
+ZH:>删除
+
+EN:>Cancel
+ZH:>取消
+
+EN:>Removing the udev rule...
+ZH:>正在删除 udev 规则...
+
+EN:>The udev rule is removed
+ZH:>udev 规则已删除
+
+EN:>The udev rule was not removed
+ZH:>udev 规则未删除
+
+EN:>The udev rule could not be removed:\n{}
+ZH:>无法删除 udev 规则：\n{}
+
+EN:>Remove it in a terminal with these commands:\n\n{}
+ZH:>请在终端中用以下命令删除：\n\n{}
+
+EN:>Main menu
+ZH:>主菜单
