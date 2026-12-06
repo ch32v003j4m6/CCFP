@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
 
 - The "Write protect" list is as wide as its longest item, so "Code 7 - No chip selected" and its
   translations are no longer cut off.
